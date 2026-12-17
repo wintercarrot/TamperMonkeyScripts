@@ -38,4 +38,4 @@ None of these scripts collect, log or send your data to third parties. Everythin
 
 ## License
 
-MIT
+[MIT](LICENSE)
